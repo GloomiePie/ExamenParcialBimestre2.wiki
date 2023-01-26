@@ -1,8 +1,8 @@
-## Pregunta 1
+## Pregunta 1.1
 ### ¿Cuántos torneos se jugaron en el 2022? 
 Se jugaron 145 torneos en el año 2022.
 
-## Pregunta 2
+## Pregunta 1.2
 ### ¿Cuáles los nombres de los torneos que se jugaron el 2022? 
 
 | Id | Nombre del torneo |
@@ -153,7 +153,7 @@ Se jugaron 145 torneos en el año 2022.
 2022-M-DC-2022-WG2-PO-GRE-JAM-01|Davis Cup WG2 PO: GRE vs JAM
 2022-M-DC-2022-WG2-PO-HKG-BEN-01|Davis Cup WG2 PO: HKG vs BEN
 
-## Pregunta 3
+## Pregunta 2
 ### Realice un Análisis Exploratorio de Datos de los datos hand y height, así como 
 ### también para los datos best_of y minutes. Acompañe sus análisis con gráficos.  
 
@@ -163,3 +163,8 @@ El mínimo de los datos de hand son: 125 y son de las personas ambidiestras.
 El máximo de los datos de height son: 211.
 El mínimo de los datos de height son: 163.
 
+## Pregunta 3
+### ¿Cuál fue el numero de sets y  el puntaje que se dieron en el partido que más minutos duro?
+El tiempo del partido más largo es de: 324 minutos
+La respuesta es la siguiente: 5,"2-6 6-7(5) 6-4 6-4 7-5"
+El primer 5 representa el número de sets jugados y lo que esta adentro de las comillas dobles es el puntaje hecho
