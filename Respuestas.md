@@ -158,27 +158,37 @@ Se jugaron 145 torneos en el año 2022.
 
 ### Hand
 El máximo de los datos de hand es: 4910 y son de las personas diestras.
+
 El mínimo de los datos de hand es: 125 y son de las personas ambidiestras.
 
 ### Height
 El máximo de los datos de height es: 211.
+
 El mínimo de los datos de height es: 163.
+
 El promedio de los datos de height es: 179.
+
 El promedio de los datos de height sin nulos es: 179.
 
 ### Set
 El máximo de los datos de set es: 5.
+
 El mínimo de los datos de height es: 3.
+
 El promedio de los datos de height es: 3.
 
 ### Minutes
-El máximo de minutes es: 324
-El mínimo de minutes es: 15
-El promedio de minutes es: 104
-El promedio de minutes, sin contar 0, es: 116
+El máximo de minutes es: 324.
+
+El mínimo de minutes es: 15.
+
+El promedio de minutes es: 104.
+
+El promedio de minutes, sin contar 0, es: 116.
 
 ## Pregunta 3
 ### ¿Cuál fue el numero de sets y  el puntaje que se dieron en el partido que más minutos duro?
+
 El tiempo del partido más largo es de: 324 minutos
 La respuesta es la siguiente: 5,"2-6 6-7(5) 6-4 6-4 7-5"
 El primer número representa el número de sets jugados y lo que esta adentro de las comillas dobles es el puntaje hecho
