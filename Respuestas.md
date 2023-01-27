@@ -158,7 +158,9 @@ Se jugaron 145 torneos en el año 2022.
 
 ### Hand
 El dato que mas se repite de la mano dominante es: 4910 personas diestras.
+
 El número de personas zurdas es: 794 personas zurdas.
+
 El dato que menos se repite de la mano dominante es: 4910 personas ambidiestras.
 
 ### Height
