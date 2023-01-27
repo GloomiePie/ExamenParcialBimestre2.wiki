@@ -157,9 +157,9 @@ Se jugaron 145 torneos en el año 2022.
 ### Realice un Análisis Exploratorio de Datos de los datos hand y height, así como también para los datos best_of y minutes. Acompañe sus análisis con gráficos.  
 
 ### Hand
-El máximo de los datos de hand es: 4910 y son de las personas diestras.
-
-El mínimo de los datos de hand es: 125 y son de las personas ambidiestras.
+El dato que mas se repite de la mano dominante es: 4910 personas diestras.
+El número de personas zurdas es: 794 personas zurdas.
+El dato que menos se repite de la mano dominante es: 4910 personas ambidiestras.
 
 ### Height
 El máximo de los datos de height es: 211.
