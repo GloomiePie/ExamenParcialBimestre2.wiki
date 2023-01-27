@@ -175,9 +175,9 @@ El promedio de los datos de height sin nulos es: 179.
 ### Set
 El máximo de los datos de set es: 5.
 
-El mínimo de los datos de height es: 3.
+El mínimo de los datos de set es: 3.
 
-El promedio de los datos de height es: 3.
+El promedio de los datos de set es: 3.
 
 ### Minutes
 El máximo de minutes es: 324.
