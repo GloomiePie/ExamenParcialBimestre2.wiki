@@ -190,5 +190,5 @@ El promedio de minutes, sin contar 0, es: 116.
 ### ¿Cuál fue el numero de sets y  el puntaje que se dieron en el partido que más minutos duro?
 
 El tiempo del partido más largo es de: 324 minutos
-La respuesta es la siguiente: 5,"2-6 6-7(5) 6-4 6-4 7-5"
+La respuesta es la siguiente: 5,"2-6 6-7(5) 6-4 6-4 7-5".
 El primer número representa el número de sets jugados y lo que esta adentro de las comillas dobles es el puntaje hecho
