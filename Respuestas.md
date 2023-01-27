@@ -163,6 +163,8 @@ El número de personas zurdas es: 794 personas zurdas.
 
 El dato que menos se repite de la mano dominante es: 4910 personas ambidiestras.
 
+![](https://github.com/GloomiePie/ExamenParcialBimestre2/blob/main/mano.png)
+
 ### Height
 El máximo de los datos de height es: 211.
 
@@ -172,12 +174,16 @@ El promedio de los datos de height es: 179.
 
 El promedio de los datos de height sin nulos es: 179.
 
+![](https://github.com/GloomiePie/ExamenParcialBimestre2/blob/main/height.png)
+
 ### Set
 El máximo de los datos de set es: 5.
 
 El mínimo de los datos de set es: 3.
 
 El promedio de los datos de set es: 3.
+
+![](https://github.com/GloomiePie/ExamenParcialBimestre2/blob/main/sets.png)
 
 ### Minutes
 El máximo de minutes es: 324.
@@ -187,6 +193,8 @@ El mínimo de minutes es: 15.
 El promedio de minutes es: 104.
 
 El promedio de minutes, sin contar 0, es: 116.
+
+![](https://github.com/GloomiePie/ExamenParcialBimestre2/blob/main/minutes.png)
 
 ## Pregunta 3
 ### ¿Cuál fue el numero de sets y  el puntaje que se dieron en el partido que más minutos duro?
